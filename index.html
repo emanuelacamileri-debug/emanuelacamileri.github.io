@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emanuela Camileri · Social Media Manager a Torino</title>
+<meta name="description" content="Emanuela Camileri, social media manager e graphic designer a Torino. Gestione social, reel, grafiche, shooting, inserzioni Meta e siti web per locali e negozi.">
+<link rel="canonical" href="https://emanuelacamileri.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://emanuelacamileri.com/">
+<meta property="og:title" content="Emanuela Camileri · Social Media Manager a Torino">
+<meta property="og:description" content="Social media manager e graphic designer a Torino: gestione social, reel, grafiche, shooting, inserzioni Meta e siti web per locali e negozi.">
+<meta property="og:image" content="https://emanuelacamileri.com/img/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%234a2c1f'/><text x='50' y='72' font-size='64' font-weight='700' text-anchor='middle' fill='%23f6d3da' font-family='Helvetica,Arial'>E</text></svg>">
+<style>
+@font-face{font-family:'Inter Tight';font-weight:100 900;font-display:swap;src:url(fonts/InterTight.woff2) format('woff2')}
+
+:root{
+  --ink:#4a2c1f; --bg:#f6d3da; --sfondo:#3b2318; --crema:#fbe7eb;
+  --rosa1:#fbe7eb; --rosa2:#f6d3da; --rosa3:#efc2cc; --rosa4:#e3a9b5; --cacao:#7a4b36; --marrone:#4a2c1f;
+  --paper:url(tex/carta.svg);
+  --gap:clamp(46px,5vw,64px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper),var(--sfondo);color:var(--ink);font:600 15px/1.35 "Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+
+/* titoli stretti come nel riferimento */
+.big{font-weight:700;text-transform:uppercase;letter-spacing:-.065em;line-height:.84}
+.cap{font-weight:700;font-size:10.5px;line-height:1.18;text-transform:uppercase;letter-spacing:.01em}
+.n{font-weight:500;letter-spacing:-.04em}
+
+.deck{max-width:1240px;margin:0 auto;padding:var(--gap);display:flex;flex-direction:column;gap:var(--gap)}
+.slide{position:relative;min-height:min(700px,56vw);padding:clamp(26px,4.4vw,60px) clamp(22px,7vw,92px);background:var(--paper),var(--bg);color:var(--ink);border-radius:0 12px 12px 12px;filter:drop-shadow(0 10px 24px rgba(20,8,4,.28))}
+.slide.cover{border-radius:12px}
+.slide:not(.cover):not(.contact):not(.index){min-height:0}
+.slide>h2.big,.slide .head .big,.slide .intro .big,.pr-intro .big,#chi-sono h2.big,#siti h2.big{font-size:clamp(40px,5.6vw,72px)}
+.slide:has(.case){min-height:0}
+.slide.scura{--bg:var(--cacao);--ink:var(--rosa1)}
+
+/* linguetta della cartella */
+.tab{position:absolute;bottom:calc(100% - 1px);left:var(--tx,0);height:48px;min-width:210px;padding:5px 42px 0;display:flex;align-items:center;justify-content:center;background:var(--paper),var(--bg);color:var(--ink);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60 C16 60 22 56 25 46 L31 16 C34 5 40 0 52 0 L248 0 C260 0 266 5 269 16 L275 46 C278 56 284 60 300 60 Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60 C16 60 22 56 25 46 L31 16 C34 5 40 0 52 0 L248 0 C260 0 266 5 269 16 L275 46 C278 56 284 60 300 60 Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;font-weight:500;letter-spacing:-.03em;font-size:clamp(17px,1.9vw,24px);white-space:nowrap;line-height:1}
+.corner{position:absolute;bottom:clamp(20px,3vw,40px);display:flex;justify-content:space-between;align-items:flex-end;left:clamp(22px,7vw,92px);right:clamp(22px,7vw,92px);gap:20px}
+.corner .num{font-size:clamp(30px,3.6vw,48px)}
+.r{text-align:right}
+
+/* bottone fisso per tornare all'indice */
+.idx{position:fixed;top:14px;right:14px;z-index:20;background:var(--rosa2);color:var(--marrone);box-shadow:0 6px 16px rgba(0,0,0,.25);padding:9px 13px;border-radius:999px;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.02em;opacity:0;pointer-events:none;transition:opacity .4s}
+.idx.on{opacity:1;pointer-events:auto}
+
+/* ---------- COPERTINA ---------- */
+.cover{display:flex;flex-direction:column;justify-content:center;min-height:min(760px,62vw)}
+.cover h1{font-size:clamp(54px,15.4vw,196px);text-align:center;margin-top:-4%}
+.cover h1 span{display:block}
+.cover .sub{text-align:center;font-weight:700;text-transform:uppercase;font-size:clamp(12px,1.25vw,16px);letter-spacing:.02em;margin-top:clamp(14px,1.8vw,24px);animation:up 1.4s .35s cubic-bezier(.2,.8,.2,1) both}
+.cover .top{font-size:12px;position:absolute;top:clamp(20px,3vw,40px);left:clamp(22px,7vw,92px);right:clamp(22px,7vw,92px);display:flex;justify-content:flex-end;gap:clamp(14px,2.4vw,34px)}
+.cover .top a{color:var(--ink)}
+.cover .top a:hover{text-decoration:underline}
+
+/* ---------- INDICE: CARTELLE IMPILATE ---------- */
+.index{background:none;filter:none;min-height:0;padding:0;height:calc(100vh + 8 * 30vh)}
+.stage{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:70px}
+.stage .meta{display:flex;justify-content:space-between;align-items:center;margin-top:22px;color:var(--rosa3)}
+.stage .count{font-size:clamp(22px,2.4vw,30px);font-weight:500;letter-spacing:-.04em}
+.file{position:relative;display:block;height:94px;margin-top:-44px;background:var(--paper),var(--bg);color:var(--ink);border-radius:0 12px 0 0;filter:drop-shadow(0 -5px 10px rgba(20,8,4,.22));transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.file:first-child{margin-top:0}
+.file:hover{transform:translateY(-10px)}
+.file.on{transform:translateY(calc(-1 * var(--lift,56px)))}
+.file.on:hover{transform:translateY(calc(-1 * var(--lift,56px) - 6px))}
+.file .open{position:absolute;left:clamp(18px,3vw,34px);top:18px;opacity:0;transform:translateY(8px);transition:opacity .6s .15s,transform .6s .15s cubic-bezier(.2,.8,.2,1)}
+.file.on .open{opacity:1;transform:none}
+.file::after{content:"";position:absolute;left:0;right:0;top:calc(100% - 2px);height:0;background:var(--paper),var(--bg);transition:height .9s cubic-bezier(.2,.8,.2,1)}
+.file.on::after{height:calc(var(--lift,56px) + 2px)}
+.file.last::after{border-radius:0 0 12px 12px}
+.file .cap.open{right:auto;text-align:left;max-width:none;display:block}
+.file .cap{position:absolute;right:clamp(18px,3vw,34px);top:16px;max-width:170px;text-align:right}
+.file.last{height:170px;border-radius:0 12px 12px 12px}
+.file.last .arrow{position:absolute;right:clamp(18px,3vw,34px);bottom:18px;font-size:34px;font-weight:400;line-height:1}
+.file.dark{--ink:var(--rosa1)}
+.file .tab{height:64px;min-width:270px;padding:4px 54px 0;font-size:clamp(20px,2.3vw,30px)}
+
+
+/* ---------- PAGINE CON TESTO A DESTRA ---------- */
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(20px,4vw,60px)}
+.split .big{font-size:clamp(40px,5.6vw,72px)}
+.side{display:flex;flex-direction:column;gap:14px;max-width:220px;justify-self:end;text-align:right}
+.stats{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.stats b{display:block;font-size:30px;font-weight:600;letter-spacing:-.05em;line-height:1}
+
+/* ---------- SERVIZI ---------- */
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:clamp(18px,2.6vw,34px)}
+.head .big{font-size:clamp(40px,5.6vw,72px)}
+.head .cap{max-width:170px;text-align:right}
+.rows li{display:grid;grid-template-columns:2.6em 1fr 70px 200px;gap:clamp(10px,2vw,26px);align-items:center;border-top:1.5px solid var(--ink);padding:10px 0}
+.rows li:last-child{border-bottom:1.5px solid var(--ink)}
+.rows .k{font-size:18px}
+.rows h3{font-size:clamp(24px,3.2vw,40px)}
+.rows .th{width:70px;aspect-ratio:4/5;overflow:hidden;filter:grayscale(.15)}
+.rows .th img,.rows .th video{width:100%;height:100%;object-fit:cover}
+.rows .cap{text-align:right}
+
+/* ---------- CASE STUDY ---------- */
+.case{display:grid;grid-template-columns:.85fr 1.5fr;gap:clamp(20px,4vw,56px);align-items:start}
+.case .big{font-size:clamp(40px,5.6vw,72px)}
+.case .txt{display:flex;flex-direction:column;gap:16px;max-width:300px}
+.case .txt p{font-weight:600;font-size:14px;line-height:1.35;letter-spacing:-.01em}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.kpis div{border-top:1.5px solid var(--ink);padding-top:8px}
+.kpis b{display:block;font-size:clamp(30px,3.6vw,46px);font-weight:600;letter-spacing:-.06em;line-height:1}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.phones video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#1c130f}
+.phones figcaption{margin-top:8px}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.photos.wide{grid-template-columns:repeat(4,1fr)}
+
+/* ---------- RISULTATI ---------- */
+.results li{display:grid;grid-template-columns:1fr auto;align-items:end;border-bottom:1.5px solid var(--ink)}
+.results .big{font-size:clamp(46px,7.4vw,96px);font-weight:600}
+.results .cap{text-align:right;max-width:170px;padding-bottom:.8em}
+
+/* ---------- SITI WEB ---------- */
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,26px);margin-top:clamp(30px,5vw,70px)}
+.four div{border-top:1.5px solid var(--ink);padding-top:10px}
+.four h3{font-size:clamp(22px,2.4vw,30px);margin:4px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;margin-top:6px}
+.chips span{border:1.5px solid var(--ink);border-radius:999px;padding:5px 9px}
+
+/* ---------- SHOP ---------- */
+.prods{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,26px)}
+.prod img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.prod .ph{overflow:hidden}
+.prod:hover img{transform:scale(1.03)}
+.prod .line{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;border-bottom:1.5px solid var(--ink);padding:10px 0 6px}
+.prod h3{font-size:clamp(24px,2.8vw,36px)}
+
+/* ---------- CONTATTI ---------- */
+.contact{display:flex;flex-direction:column;justify-content:center;min-height:min(760px,62vw)}
+.contact h2{font-size:clamp(60px,12vw,156px)}
+.contact .mail{display:inline-block;margin-top:clamp(20px,3vw,36px);font-size:clamp(22px,3.4vw,44px);font-weight:600;letter-spacing:-.05em;border-bottom:2px solid var(--ink);line-height:1.05}
+.contact .mail:hover{color:var(--crema);border-color:var(--crema)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,170px));gap:20px;margin-top:clamp(24px,3vw,40px)}
+.steps div{border-top:1.5px solid var(--ink);padding-top:8px;font-size:12px}
+footer .legal{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 18px;border-top:1px solid rgba(239,194,204,.25);padding-top:12px;margin-top:4px;opacity:.8}
+footer .legal a{text-decoration:underline;text-underline-offset:2px}
+footer{max-width:1240px;margin:0 auto;padding:4px var(--gap) 28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--rosa3)}
+
+/* ---------- LINGUA ---------- */
+.lang{position:fixed;top:14px;left:14px;z-index:21;display:flex;background:var(--rosa2);border-radius:999px;padding:3px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.lang button{border:0;background:none;font:700 11px/1 "Inter Tight",Helvetica,Arial,sans-serif;letter-spacing:.04em;color:var(--marrone);padding:7px 11px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--marrone);color:var(--rosa1)}
+@media (max-width:820px){.lang{top:auto;bottom:14px}}
+
+/* ---------- LA TUA PRATICA ---------- */
+.pr-grid{display:grid;grid-template-columns:1fr minmax(0,520px);gap:clamp(28px,5vw,70px);align-items:start}
+.pr-intro p{max-width:420px;margin-top:22px;font-size:clamp(16px,1.3vw,19px);line-height:1.3;font-weight:500}
+.pr-intro p.cap{font-size:10.5px;opacity:.75}
+.scheda{position:relative;background:var(--paper),var(--rosa1);border-radius:6px 6px 10px 10px;padding:30px clamp(20px,3vw,34px) 28px;box-shadow:0 16px 34px rgba(40,16,8,.22);background-image:var(--paper),repeating-linear-gradient(transparent 0 33px,rgba(74,44,31,.07) 33px 34px);min-height:430px;transform:rotate(1.2deg);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.scheda:hover{transform:rotate(0)}
+.scheda::before{content:"";position:absolute;top:-12px;left:28px;width:84px;height:26px;background:rgba(239,194,204,.75);transform:rotate(-4deg);border-radius:2px}
+.sc-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--ink);padding-bottom:10px;margin-bottom:22px}
+.sc-bar{height:4px;background:rgba(74,44,31,.15);border-radius:4px;margin:-12px 0 22px;overflow:hidden}
+.sc-bar i{display:block;height:100%;background:var(--ink);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.sc-q{font-size:clamp(24px,2.4vw,34px);font-weight:600;letter-spacing:-.04em;line-height:1.02;margin-bottom:22px}
+.sc-opts{display:grid;gap:9px}
+.sc-opts button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;border:1.5px solid var(--ink);border-radius:999px;font-weight:500;font-size:15px;line-height:1.15;transition:background .25s,color .25s,transform .25s}
+.sc-opts button:hover,.sc-opts button:focus-visible{background:var(--ink);color:var(--rosa1);transform:translateX(4px)}
+.sc-opts button::after{content:"→";opacity:.5}
+.sc-back{all:unset;cursor:pointer;margin-top:18px;display:inline-block}
+.fade{animation:scin .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes scin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.timbro{position:absolute;right:22px;top:58px;width:118px;height:118px;border:3px solid #a3473f;color:#a3473f;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-12deg);animation:stamp .55s .15s cubic-bezier(.2,1.6,.4,1) both;text-align:center;mix-blend-mode:multiply}
+.timbro b{font-size:38px;letter-spacing:-.05em;line-height:.9}
+.timbro span{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;max-width:90px}
+@keyframes stamp{from{opacity:0;transform:rotate(-12deg) scale(2.2)}to{opacity:1;transform:rotate(-12deg) scale(1)}}
+.esito h3{font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.045em;line-height:1;max-width:calc(100% - 130px);margin-bottom:18px}
+.esito ol{list-style:none;counter-reset:t;display:grid;gap:10px;margin-bottom:18px}
+.esito li{counter-increment:t;display:grid;grid-template-columns:30px 1fr;font-size:15px;line-height:1.25;font-weight:500}
+.esito li::before{content:"(" counter(t) ")";font-weight:700}
+.esito .serv{border-top:1.5px solid var(--ink);padding-top:12px;margin-bottom:18px;font-size:15px;font-weight:500}
+.esito .serv b{font-weight:700}
+.sc-send{display:inline-block;background:var(--ink);color:var(--rosa1);padding:14px 20px;border-radius:999px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.02em;transition:transform .3s}
+.sc-send:hover{transform:translateY(-3px)}
+.sc-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+@media (max-width:820px){.pr-grid{grid-template-columns:1fr}.scheda{transform:none;min-height:0}.timbro{width:92px;height:92px;top:54px;right:14px}.timbro b{font-size:30px}.esito h3{max-width:calc(100% - 100px)}}
+
+/* ---------- MOVIMENTO (fluido) ---------- */
+.rv{opacity:0;transform:translateY(24px);filter:blur(6px);transition:opacity 1.1s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1),filter 1.1s}
+.rv.in{opacity:1;transform:none;filter:none}
+.slide.rv>.tab{transform:translateY(30px);transition:transform 1.1s .35s cubic-bezier(.2,.8,.2,1)}
+.slide.rv.in>.tab{transform:none}
+.cover h1 span{animation:up 1.4s cubic-bezier(.2,.8,.2,1) both}
+.cover h1 span+span{animation-delay:.15s}
+@keyframes up{from{opacity:0;transform:translateY(40px);filter:blur(10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}}
+
+/* ---------- TELEFONO ---------- */
+@media (max-width:820px){
+  .slide{min-height:auto}
+  .cover,.contact{min-height:78svh}
+  .cover .top{justify-content:space-between}
+  .split,.case{grid-template-columns:1fr}
+  .side{justify-self:start;text-align:left;max-width:none}
+  .rows li{grid-template-columns:2em 1fr 56px}
+  .rows .th{width:56px}
+  .rows li .cap{grid-column:2/-1;text-align:left}
+  .four{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .four h3{font-size:20px;hyphens:manual;overflow-wrap:anywhere}
+  .prods{grid-template-columns:1fr}
+  .chips{justify-content:flex-start}
+  .steps{grid-template-columns:1fr}
+  .corner{position:static;margin-top:30px}
+  .cover .corner,.contact .corner{position:absolute;margin:0}
+  .contact{padding-bottom:110px}
+  .photos.wide{grid-template-columns:repeat(2,1fr)}
+  .tab{min-width:150px;height:40px;padding:4px 28px 0;font-size:15px}
+  .tab{left:max(0px,min(var(--tx,0%),calc(100% - 235px)))}
+  .file{height:86px;margin-top:-34px}
+  .file .tab{height:44px;min-width:160px;padding:4px 30px 0;font-size:18px}
+  .index{height:calc(100svh + 8 * 26vh)}
+  .stage{height:100svh;padding-top:40px}
+  .file{--lift:46px}
+  .file .cap{display:none}
+  .deck{gap:52px}
+  .idx{top:auto;bottom:14px}
+}
+</style>
+</head>
+<body>
+
+<a class="idx" href="#indice">↑ Indice</a>
+<div class="lang" role="group" aria-label="Lingua / Language"><button type="button" data-l="it" aria-pressed="true">IT</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+
+<main class="deck">
+
+  <!-- COPERTINA -->
+  <section class="slide cover" id="top" style="--bg:var(--rosa3)">
+    <nav class="top cap">
+      <a href="#servizi">Servizi</a><a href="#lavori">Lavori</a><a href="#siti">Siti web</a><a href="#contatti">Contatti</a>
+    </nav>
+    <h1 class="big"><span>Emanuela</span><span>Camileri</span></h1>
+    <p class="sub">Social media manager e graphic designer</p>
+    <div class="corner cap">
+      <span>Torino, Italia</span>
+      <span class="r">Servizi, lavori<br>e contatti</span>
+    </div>
+  </section>
+
+  <!-- INDICE -->
+  <section class="slide index" id="indice">
+   <div class="stage">
+    <div class="files">
+    <a class="file" href="#chi-sono" style="--bg:var(--rosa1);--tx:2%"><span class="tab">(1) Chi sono</span><span class="open cap">Apri →</span><span class="cap">Chi c'è dietro i profili</span></a>
+    <a class="file" href="#servizi" style="--bg:var(--rosa2);--tx:30%"><span class="tab">(2) Servizi</span><span class="open cap">Apri →</span><span class="cap">Cosa posso fare per il tuo brand</span></a>
+    <a class="file" href="#lavori" style="--bg:var(--rosa3);--tx:12%"><span class="tab">(3) Case study</span><span class="open cap">Apri →</span><span class="cap">Quattro brand, lavori veri</span></a>
+    <a class="file" href="#risultati" style="--bg:var(--rosa4);--tx:48%"><span class="tab">(4) Risultati</span><span class="open cap">Apri →</span><span class="cap">I numeri da quando seguo i profili</span></a>
+    <a class="file" href="#siti" style="--bg:#c98e86;--tx:22%"><span class="tab">(5) Siti web</span><span class="open cap">Apri →</span><span class="cap">Per locali e negozi di Torino</span></a>
+    <a class="file dark" href="#shop" style="--bg:var(--cacao);--tx:56%"><span class="tab">(6) Shop</span><span class="open cap">Apri →</span><span class="cap">Template e caroselli pronti</span></a>
+    <a class="file dark" href="#pratica" style="--bg:#9c6450;--tx:34%"><span class="tab">(7) La tua pratica</span><span class="open cap">Apri →</span><span class="cap">Check-up gratis del tuo profilo</span></a>
+    <a class="file dark last" href="#contatti" style="--bg:var(--marrone);--tx:6%"><span class="tab">(8) Contatti</span><span class="open cap">Apri →</span><span class="cap">Come lavorare insieme</span><span class="arrow">→</span></a>
+    </div>
+    <div class="meta cap"><span class="count n">(1/8)</span><span>Scorri per sfogliare ↓</span></div>
+   </div>
+  </section>
+
+  <!-- (1) CHI SONO -->
+  <section class="slide rv" id="chi-sono" style="--bg:var(--rosa1);--tx:2%">
+    <span class="tab">(1) Chi sono</span>
+    <div class="split">
+      <h2 class="big">Sono Emanuela, social media manager a Torino</h2>
+      <div class="side cap">
+        <p>Aiuto brand e attività locali a farsi riconoscere al primo sguardo: strategia, grafiche, reel, foto e inserzioni, con uno stile coerente.</p>
+        <p>Parto da quello che i clienti chiedono davvero e lo trasformo in contenuti che restano.</p>
+        <div class="stats">
+          <div><b class="n">12 mln</b>visualizzazioni</div>
+          <div><b class="n">96K+</b>follower nei profili che seguo</div>
+          <div><b class="n">4</b>brand: Louis Studio, Louis Jewels, Louis Piercer, Ikram PMU</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- (2) SERVIZI -->
+  <section class="slide rv" id="servizi" style="--bg:var(--rosa2);--tx:30%">
+    <span class="tab">(2) Servizi</span>
+    <div class="head"><h2 class="big">Servizi</h2><span class="cap">Dall'idea al risultato, con un unico stile riconoscibile</span></div>
+    <ol class="rows">
+      <li><span class="k n">01</span><h3 class="big">Gestione social</h3><div class="th"><img src="img/lavori/j1.jpg" alt="" loading="lazy"></div><p class="cap">Piano editoriale, post, storie e pubblicazione, ogni settimana</p></li>
+      <li><span class="k n">02</span><h3 class="big">Reel e video</h3><div class="th"><video src="video/piercing.mp4" poster="video/piercing.jpg" muted loop playsinline autoplay preload="none"></video></div><p class="cap">Idee, copioni e montaggio pensati per essere guardati fino alla fine</p></li>
+      <li><span class="k n">03</span><h3 class="big">Grafiche e caroselli</h3><div class="th"><img src="video/jewels.jpg" alt="" loading="lazy"></div><p class="cap">Caroselli, copertine, storie in evidenza e guide nello stile del brand</p></li>
+      <li><span class="k n">04</span><h3 class="big">Shooting editoriali</h3><div class="th"><img src="img/lavori/j3.jpg" alt="" loading="lazy"></div><p class="cap">Luce morbida e pose da rivista, anche per un gioiello piccolo</p></li>
+      <li><span class="k n">05</span><h3 class="big">Inserzioni Meta</h3><div class="th"><img src="video/walkin.jpg" alt="" loading="lazy"></div><p class="cap">Campagne per portare visite al profilo, messaggi e clienti in negozio</p></li>
+      <li><span class="k n">06</span><h3 class="big">Siti web e Google</h3><div class="th"><img src="img/lavori/locale-dolce.jpg" alt="" loading="lazy"></div><p class="cap">Siti per locali e negozi, con scheda Google, menu e prenotazioni</p></li>
+    </ol>
+  </section>
+
+  <!-- (3) CASE STUDY: LOUIS STUDIO -->
+  <section class="slide rv" id="lavori" style="--bg:var(--rosa3);--tx:12%">
+    <span class="tab">(3.1) Louis Studio</span>
+    <div class="case">
+      <div class="txt">
+        <h2 class="big">Louis Studio</h2>
+        <span class="cap">Tattoo e piercing walk-in · 15,2K follower</span>
+        <p>Lo studio lavora senza appuntamento, ma online non si capiva. Ho messo "walk-in, tutti i giorni" al centro di tutto: reel con le reazioni vere dei clienti, caroselli e campagne Meta.</p>
+        <div class="kpis">
+          <div><b>3→40</b><span class="cap">clic sul link al giorno, in media</span></div>
+          <div><b>130K</b><span class="cap">visualizzazioni della campagna walk-in</span></div>
+        </div>
+      </div>
+      <div class="phones">
+        <figure><video src="video/walkin.mp4" poster="video/walkin.jpg" muted loop playsinline autoplay preload="none"></video><figcaption class="cap">Campagna walk-in</figcaption></figure>
+        <figure><video src="video/tatuaggio.mp4" poster="video/tatuaggio.jpg" muted loop playsinline autoplay preload="none"></video><figcaption class="cap">Reel che spiegano</figcaption></figure>
+        <figure><video src="video/piercing.mp4" poster="video/piercing.jpg" muted loop playsinline autoplay preload="none"></video><figcaption class="cap">Domande dei clienti</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY: LOUIS JEWELS -->
+  <section class="slide rv" style="--bg:var(--rosa1);--tx:36%">
+    <span class="tab">(3.2) Louis Jewels</span>
+    <div class="case">
+      <div class="txt">
+        <h2 class="big">Louis Jewels</h2>
+        <span class="cap">Gioielli in titanio · 24K follower</span>
+        <p>Foto editoriali, collezioni stagionali e contenuti che portano traffico al sito. Un feed curato, non caotico.</p>
+        <div class="kpis">
+          <div><b>41K</b><span class="cap">clic verso il sito</span></div>
+          <div><b>×2</b><span class="cap">nuovi follower</span></div>
+        </div>
+      </div>
+      <div class="photos">
+        <img src="img/lavori/j4.jpg" alt="Campagna di Natale di Louis Jewels" loading="lazy">
+        <img src="img/lavori/j6.jpg" alt="Still life di un anello" loading="lazy">
+        <img src="img/lavori/j1.jpg" alt="Ear curation" loading="lazy">
+        <img src="img/lavori/p3.jpg" alt="" loading="lazy">
+        <img src="img/lavori/j3.jpg" alt="" loading="lazy">
+        <video src="video/jewels.mp4" poster="video/jewels.jpg" muted loop playsinline autoplay preload="none" style="width:100%;aspect-ratio:4/5;object-fit:cover"></video>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY: PIERCER + IKRAM -->
+  <section class="slide rv" style="--bg:var(--rosa2);--tx:58%">
+    <span class="tab">(3.3) Piercer e Ikram</span>
+    <div class="case">
+      <div class="txt">
+        <h2 class="big">Louis Piercer e Ikram PMU</h2>
+        <span class="cap">Piercing · 51,2K follower<br>Trucco permanente · 6.143 follower</span>
+        <p>Reel educativi che rispondono alle domande dei clienti, collaborazioni tra i profili, primi piani e guide illustrate da salvare.</p>
+      </div>
+      <div class="photos wide">
+        <img src="img/lavori/p1.jpg" alt="" loading="lazy">
+        <img src="img/lavori/p5.jpg" alt="" loading="lazy">
+        <img src="img/lavori/i2.jpg" alt="" loading="lazy">
+        <img src="img/lavori/i4.jpg" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- (4) RISULTATI -->
+  <section class="slide rv" id="risultati" style="--bg:var(--rosa4);--tx:48%">
+    <span class="tab">(4) Risultati</span>
+    <div class="head"><h2 class="big">Risultati</h2><span class="cap">Da quando seguo i profili: Louis Studio, Louis Jewels e Louis Piercer, dati di Meta Business Suite</span></div>
+    <ol class="results">
+      <li><span class="big">12 mln</span><span class="cap">Visualizzazioni</span></li>
+      <li><span class="big">870.650</span><span class="cap">Persone raggiunte</span></li>
+      <li><span class="big">103.520</span><span class="cap">Visite al profilo</span></li>
+      <li><span class="big">57.150</span><span class="cap">Clic su sito e prenotazioni</span></li>
+      <li><span class="big">6.730</span><span class="cap">Nuovi follower</span></li>
+    </ol>
+  </section>
+
+  <!-- (5) SITI WEB -->
+  <section class="slide rv" id="siti" style="--bg:var(--rosa1);--tx:22%">
+    <span class="tab">(5) Siti web</span>
+    <div class="split">
+      <h2 class="big">Siti per locali e negozi di Torino</h2>
+      <div class="side cap">
+        <p>Faccio il sito, le foto e i testi, e sistemo la scheda Google. Tu non devi scrivere né caricare niente.</p>
+        <div class="chips"><span>Bar</span><span>Pasticcerie</span><span>Ristoranti</span><span>Parrucchieri</span><span>Tatuatori</span><span>Negozi</span><span>Studi</span></div>
+      </div>
+    </div>
+    <div class="four">
+      <div><span class="n">(1)</span><h3 class="big">Il sito</h3><p class="cap">Fatto per il telefono, con il tuo stile: chi sei, cosa offri, orari e contatti</p></div>
+      <div><span class="n">(2)</span><h3 class="big">Le foto</h3><p class="cap">Scatti veri nel tuo locale, da usare anche su Instagram</p></div>
+      <div><span class="n">(3)</span><h3 class="big">Google</h3><p class="cap">Scheda su Maps completa: orari, foto, link e risposte alle recensioni</p></div>
+      <div><span class="n">(4)</span><h3 class="big">Menu e prenota&shy;zioni</h3><p class="cap">Menu sempre aggiornato, QR sul tavolo e prenotazioni dirette</p></div>
+    </div>
+  </section>
+
+  <!-- (6) SHOP -->
+  <section class="slide rv" id="shop" style="--bg:var(--rosa2);--tx:56%">
+    <span class="tab">(6) Shop</span>
+    <div class="head"><h2 class="big">Shop</h2><span class="cap">Per chi vuole fare da sé: template e caroselli che ho disegnato io</span></div>
+    <div class="prods">
+      <a class="prod" href="https://emanuelacami.gumroad.com/l/ovra-readymag-template" target="_blank" rel="noopener">
+        <div class="ph"><img src="img/shop/ovra.jpg" alt="Ovra, template Readymag" loading="lazy"></div>
+        <div class="line"><h3 class="big">Ovra</h3><span class="cap r">Template Readymag<br>con editor senza codice →</span></div>
+      </a>
+      <a class="prod" href="https://emanuelacami.gumroad.com/l/trenta-caroselli" target="_blank" rel="noopener">
+        <div class="ph"><img src="img/shop/caroselli.jpg" alt="Tre stili, trenta caroselli per Canva" loading="lazy"></div>
+        <div class="line"><h3 class="big">30 caroselli</h3><span class="cap r">Tre stili da modificare<br>in Canva →</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- (7) LA TUA PRATICA -->
+  <section class="slide pratica rv" id="pratica" style="--bg:var(--rosa3);--tx:34%">
+    <span class="tab">(7) La tua pratica</span>
+    <div class="pr-grid">
+      <div class="pr-intro">
+        <h2 class="big">Apri la tua pratica</h2>
+        <p>Sei domande, un minuto. Ti dico come sta il tuo profilo, cosa sistemerei per prima cosa e quale servizio ti serve davvero.</p>
+        <p class="cap">Nessun dato viene salvato: decidi tu se spedirmi la pratica.</p>
+      </div>
+      <div class="scheda" id="scheda" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- (8) CONTATTI -->
+  <section class="slide scura contact rv" id="contatti" style="--tx:6%">
+    <span class="tab">(8) Contatti</span>
+    <h2 class="big">Lavoriamo<br>insieme</h2>
+    <div><a class="mail" href="mailto:emanuelacamileri@gmail.com?subject=Ciao%20Emanuela">emanuelacamileri@gmail.com</a></div>
+    <div class="steps cap">
+      <div>(1) Mi scrivi due righe su di te</div>
+      <div>(2) Ci sentiamo 20 minuti</div>
+      <div>(3) Ti mando una proposta su misura</div>
+    </div>
+    <div class="corner"><span class="cap">Torino, Italia</span><span class="cap r"><a href="https://www.instagram.com/social.byemi" target="_blank" rel="noopener">Instagram ↗</a><br><a href="https://emanuelacami.gumroad.com" target="_blank" rel="noopener">Shop su Gumroad ↗</a></span></div>
+  </section>
+</main>
+
+<footer class="cap">
+  <span>© 2026 Emanuela Camileri · Torino</span>
+  <span>I risultati sono dati reali di Meta Business Suite</span>
+  <div class="legal">
+    <span>WESH S.R.L.</span>
+    <span>Via Massimo d'Azeglio 12, 14053 Canelli (AT)</span>
+    <span>P. IVA e C.F. 01705160057</span>
+    <span>REA 303931</span>
+    <span>Capitale sociale € 10.000</span>
+    <!-- DA VERIFICARE: se interamente versato scrivere "€ 10.000 i.v."; se c'è un solo socio aggiungere "Società a socio unico" (art. 2250 c.c.) -->
+    <span>PEC <a href="mailto:weshsrl@pecimprese.it">weshsrl@pecimprese.it</a></span>
+    <a href="privacy.html">Privacy e cookie</a>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.25});
+document.querySelectorAll('video').forEach(v=>vo.observe(v));
+const idx=document.querySelector('.idx'),ix=document.getElementById('indice');
+const ct=document.getElementById('contatti');
+// archivio: scorrendo si alza una cartella alla volta
+const files=[...document.querySelectorAll('.file')],cnt=document.querySelector('.stage .count');let raf=0;
+function scene(){raf=0;const total=ix.offsetHeight-innerHeight;const p=Math.min(1,Math.max(0,-ix.getBoundingClientRect().top/Math.max(1,total)));const k=Math.min(files.length-1,Math.floor(p*files.length));files.forEach((f,i)=>f.classList.toggle('on',i===k));cnt.textContent='('+(k+1)+'/'+files.length+')'}
+addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(scene)},{passive:true});addEventListener('resize',scene);scene();
+addEventListener('scroll',()=>idx.classList.toggle('on',scrollY>ix.offsetTop+ix.offsetHeight&&scrollY+innerHeight<ct.offsetTop+ct.offsetHeight*.6),{passive:true});
+
+// lingua: italiano / inglese
+const EN={"↑ Indice": "↑ Index", "Servizi": "Services", "Lavori": "Work", "Siti web": "Websites", "Contatti": "Contact", "Social media manager e graphic designer": "Social media manager and graphic designer", "Torino, Italia": "Turin, Italy", "Servizi, lavori": "Services, work", "e contatti": "and contact", "(1) Chi sono": "(1) About me", "Chi c'è dietro i profili": "Who's behind the profiles", "(2) Servizi": "(2) Services", "Cosa posso fare per il tuo brand": "What I can do for your brand", "(3) Case study": "(3) Case studies", "Quattro brand, lavori veri": "Four brands, real work", "(4) Risultati": "(4) Results", "I numeri da quando seguo i profili": "The numbers since I took over the profiles", "(5) Siti web": "(5) Websites", "Per locali e negozi di Torino": "For cafés, restaurants and shops in Turin", "(6) Shop": "(6) Shop", "Template e caroselli pronti": "Ready-made templates and carousels", "(8) Contatti": "(8) Contact", "(7) La tua pratica": "(7) Your file", "Check-up gratis del tuo profilo": "A free check-up of your profile", "Apri la tua pratica": "Open your file", "Sei domande, un minuto. Ti dico come sta il tuo profilo, cosa sistemerei per prima cosa e quale servizio ti serve davvero.": "Six questions, one minute. I'll tell you how your profile is doing, what I'd fix first and which service you actually need.", "Nessun dato viene salvato: decidi tu se spedirmi la pratica.": "Nothing is saved: you decide whether to send me your file.", "Come lavorare insieme": "How to work together", "Sono Emanuela, social media manager a Torino": "I'm Emanuela, a social media manager in Turin", "Aiuto brand e attività locali a farsi riconoscere al primo sguardo: strategia, grafiche, reel, foto e inserzioni, con uno stile coerente.": "I help brands and local businesses stand out at first glance: strategy, graphics, reels, photos and ads, all in one consistent style.", "Parto da quello che i clienti chiedono davvero e lo trasformo in contenuti che restano.": "I start from what customers really ask and turn it into content that sticks.", "12 mln": "12M", "visualizzazioni": "views", "follower nei profili che seguo": "followers across the profiles I manage", "brand: Louis Studio, Louis Jewels, Louis Piercer, Ikram PMU": "brands: Louis Studio, Louis Jewels, Louis Piercer, Ikram PMU", "Chi sono": "About me", "Dall'idea al risultato, con un unico stile riconoscibile": "From idea to results, in one recognisable style", "Gestione social": "Social media management", "Piano editoriale, post, storie e pubblicazione, ogni settimana": "Content plan, posts, stories and publishing, every week", "Reel e video": "Reels and video", "Idee, copioni e montaggio pensati per essere guardati fino alla fine": "Ideas, scripts and editing made to be watched to the end", "Grafiche e caroselli": "Graphics and carousels", "Caroselli, copertine, storie in evidenza e guide nello stile del brand": "Carousels, covers, highlights and guides in the brand's style", "Shooting editoriali": "Editorial shoots", "Luce morbida e pose da rivista, anche per un gioiello piccolo": "Soft light and magazine poses, even for a tiny piece of jewellery", "Inserzioni Meta": "Meta ads", "Campagne per portare visite al profilo, messaggi e clienti in negozio": "Campaigns that bring profile visits, messages and customers through the door", "Siti web e Google": "Websites and Google", "Siti per locali e negozi, con scheda Google, menu e prenotazioni": "Websites for cafés and shops, with Google profile, menu and bookings", "Tattoo e piercing walk-in · 15,2K follower": "Walk-in tattoo and piercing · 15.2K followers", "Lo studio lavora senza appuntamento, ma online non si capiva. Ho messo \"walk-in, tutti i giorni\" al centro di tutto: reel con le reazioni vere dei clienti, caroselli e campagne Meta.": "The studio works without appointments, but online nobody could tell. I put \"walk-in, every day\" at the centre of everything: reels with real customer reactions, carousels and Meta campaigns.", "clic sul link al giorno, in media": "link clicks a day, on average", "visualizzazioni della campagna walk-in": "views on the walk-in campaign", "Campagna walk-in": "Walk-in campaign", "Reel che spiegano": "Explainer reels", "Domande dei clienti": "Customer questions", "Gioielli in titanio · 24K follower": "Titanium jewellery · 24K followers", "Foto editoriali, collezioni stagionali e contenuti che portano traffico al sito. Un feed curato, non caotico.": "Editorial photos, seasonal collections and content that drives traffic to the website. A curated feed, not a chaotic one.", "clic verso il sito": "clicks to the website", "nuovi follower": "new followers", "(3.3) Piercer e Ikram": "(3.3) Piercer and Ikram", "Risultati": "Results", "Louis Piercer e Ikram PMU": "Louis Piercer and Ikram PMU", "Piercing · 51,2K follower": "Piercing · 51.2K followers", "Trucco permanente · 6.143 follower": "Permanent make-up · 6,143 followers", "Reel educativi che rispondono alle domande dei clienti, collaborazioni tra i profili, primi piani e guide illustrate da salvare.": "Educational reels that answer customer questions, collaborations between the profiles, close-ups and illustrated guides worth saving.", "Case study": "Case studies", "Da quando seguo i profili: Louis Studio, Louis Jewels e Louis Piercer, dati di Meta Business Suite": "Since I took over the profiles: Louis Studio, Louis Jewels and Louis Piercer, Meta Business Suite data", "Visualizzazioni": "Views", "870.650": "870,650", "Persone raggiunte": "People reached", "103.520": "103,520", "Visite al profilo": "Profile visits", "57.150": "57,150", "Clic su sito e prenotazioni": "Clicks to website and bookings", "6.730": "6,730", "Nuovi follower": "New followers", "Siti per locali e negozi di Torino": "Websites for cafés and shops in Turin", "Faccio il sito, le foto e i testi, e sistemo la scheda Google. Tu non devi scrivere né caricare niente.": "I make the website, the photos and the copy, and set up your Google profile. You don't have to write or upload a thing.", "Pasticcerie": "Pastry shops", "Ristoranti": "Restaurants", "Parrucchieri": "Hair salons", "Tatuatori": "Tattoo studios", "Negozi": "Shops", "Studi": "Practices", "Il sito": "The website", "Fatto per il telefono, con il tuo stile: chi sei, cosa offri, orari e contatti": "Made for phones, in your style: who you are, what you offer, opening hours and contacts", "Le foto": "The photos", "Scatti veri nel tuo locale, da usare anche su Instagram": "Real shots in your place, to use on Instagram too", "Scheda su Maps completa: orari, foto, link e risposte alle recensioni": "A complete Maps profile: hours, photos, links and replies to reviews", "Menu e prenota­zioni": "Menu and book­ings", "Menu sempre aggiornato, QR sul tavolo e prenotazioni dirette": "An always up-to-date menu, a QR code on the table and direct bookings", "Per chi vuole fare da sé: template e caroselli che ho disegnato io": "For the do-it-yourselfers: templates and carousels I designed", "con editor senza codice →": "with a no-code editor →", "30 caroselli": "30 carousels", "Tre stili da modificare": "Three styles to edit", "in Canva →": "in Canva →", "Lavoriamo": "Let's work", "insieme": "together", "(1) Mi scrivi due righe su di te": "(1) Send me a few lines about you", "(2) Ci sentiamo 20 minuti": "(2) We talk for 20 minutes", "(3) Ti mando una proposta su misura": "(3) I send you a tailored proposal", "Shop su Gumroad ↗": "Shop on Gumroad ↗", "Apri →": "Open →", "Scorri per sfogliare ↓": "Scroll to browse ↓", "© 2026 Emanuela Camileri · Torino": "© 2026 Emanuela Camileri · Turin", "I risultati sono dati reali di Meta Business Suite": "Results are real Meta Business Suite data", "Via Massimo d'Azeglio 12, 14053 Canelli (AT)": "Via Massimo d'Azeglio 12, 14053 Canelli (AT), Italy", "P. IVA e C.F. 01705160057": "VAT and tax no. IT01705160057", "REA 303931": "Company register (REA) 303931", "Capitale sociale € 10.000": "Share capital € 10,000", "Privacy e cookie": "Privacy and cookies"};
+const META={it:{t:document.title,d:document.querySelector('meta[name=description]').content},en:{t:'Emanuela Camileri · Social Media Manager in Turin',d:'Emanuela Camileri, social media manager and graphic designer in Turin. Social media management, reels, graphics, shoots, Meta ads and websites for cafés and shops.'}};
+const tn=[];const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let t;
+while(t=tw.nextNode()){const k=t.nodeValue.trim().replace(/\s+/g,' ');if(EN[k]){const it=t.nodeValue;tn.push({n:t,it,en:it.replace(it.trim(),EN[k])})}}
+function setLang(l){tn.forEach(o=>o.n.nodeValue=l==='en'?o.en:o.it);document.documentElement.lang=l;document.title=META[l].t;document.querySelector('meta[name=description]').content=META[l].d;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('lingua',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let saved=null;try{saved=localStorage.getItem('lingua')}catch(e){}
+if(saved==='en'||location.hash==='#en')setLang('en');
+
+// la tua pratica: check-up interattivo
+const PQ=[
+ {it:"Che attività hai?",en:"What kind of business do you run?",k:"tipo",o:[["Locale o ristorante","Café or restaurant",0],["Negozio o brand","Shop or brand",0],["Studio: tattoo, beauty, salute","Studio: tattoo, beauty, wellness",0],["Libera professione","Freelance professional",0]]},
+ {it:"Quanto spesso pubblichi?",en:"How often do you post?",k:"freq",o:[["Ogni giorno o quasi","Every day or nearly",3],["2 o 3 volte a settimana","2 or 3 times a week",2],["Quando capita","Whenever I can",1],["Quasi mai","Hardly ever",0]]},
+ {it:"Fai reel?",en:"Do you make reels?",k:"reel",o:[["Sì, ogni settimana","Yes, every week",3],["Ogni tanto","Now and then",2],["Li ho provati ma non vanno","I tried, they don't work",1],["No","No",0]]},
+ {it:"Chi apre il profilo capisce in 3 secondi cosa fai e come prenotare?",en:"Can a visitor tell in 3 seconds what you do and how to book?",k:"bio",o:[["Sì, è tutto chiaro","Yes, it's all clear",3],["Più o meno","More or less",1],["Non credo","I don't think so",0]]},
+ {it:"Instagram ti porta clienti?",en:"Does Instagram bring you customers?",k:"clienti",o:[["Sì, me lo dicono","Yes, they tell me",3],["Qualcuno","A few",2],["Non so misurarlo","I can't measure it",1],["No","No",0]]},
+ {it:"Hai un sito o una scheda Google curata?",en:"Do you have a website or a polished Google profile?",k:"sito",o:[["Tutti e due","Both",3],["Solo uno dei due","Just one of them",2],["Nessuno","Neither",0]]}
+];
+const TIP={
+ freq:{it:"Serve costanza: un piano editoriale ti toglie l'ansia di cosa pubblicare.",en:"You need consistency: a content plan takes away the stress of what to post.",s:["Gestione social","Social media management"]},
+ reel:{it:"I reel portano persone nuove: si parte da 2 a settimana, con un'idea chiara.",en:"Reels bring new people: start with 2 a week, built on one clear idea.",s:["Reel e video","Reels and video"]},
+ bio:{it:"Chi arriva deve capire subito chi sei e come prenotare: bio, copertine e storie in evidenza.",en:"Visitors must get who you are and how to book at once: bio, covers and highlights.",s:["Grafiche e caroselli","Graphics and carousels"]},
+ clienti:{it:"Diamo al profilo un obiettivo che si misura: clic, messaggi, prenotazioni.",en:"Give the profile a goal you can measure: clicks, messages, bookings.",s:["Inserzioni Meta","Meta ads"]},
+ sito:{it:"Una scheda Google curata e un sito semplice ti fanno trovare da chi cerca in zona.",en:"A polished Google profile and a simple website get you found by people nearby.",s:["Siti web e Google","Websites and Google"]}
+};
+const UI={it:{tit:"Pratica n°",q:"Domanda",back:"← Indietro",esito:"Esito",fit:["Profilo in forma: ora si tratta di crescere.","Buone basi, manca il metodo.","C'è tanto spazio per crescere (ed è una buona notizia)."],ok:"Il profilo è già in ordine: lavoriamo su contenuti che si fanno notare.",serv:"Il servizio che ti consiglio:",send:"Spedisci la pratica →",redo:"Rifai il check-up",subj:"La mia pratica: check-up del profilo",punti:"punti"},
+ en:{tit:"File no.",q:"Question",back:"← Back",esito:"Result",fit:["Your profile is in shape: now it's about growing.","Good foundations, missing a method.","Lots of room to grow (which is good news)."],ok:"Your profile is in good order: let's work on content that gets noticed.",serv:"The service I'd recommend:",send:"Send me your file →",redo:"Take it again",subj:"My file: profile check-up",punti:"points"}};
+const sch=document.getElementById('scheda'),nPr=String(Math.floor(100+Math.random()*900));let step=0,ans=[];
+const L=()=>document.documentElement.lang==='en'?'en':'it';
+function head(){const u=UI[L()];return '<div class="sc-head cap"><span>'+u.tit+' '+nPr+'</span><span>'+(step<PQ.length?u.q+' '+(step+1)+'/'+PQ.length:u.esito)+'</span></div><div class="sc-bar"><i style="width:'+Math.round(Math.min(step,PQ.length)/PQ.length*100)+'%"></i></div>'}
+function render(){const l=L(),u=UI[l],li=l==='en'?1:0;
+ if(step<PQ.length){const q=PQ[step];
+  sch.innerHTML=head()+'<div class="fade"><p class="sc-q">'+q[l]+'</p><div class="sc-opts">'+q.o.map((o,i)=>'<button type="button" data-i="'+i+'">'+o[li]+'</button>').join('')+'</div>'+(step?'<button type="button" class="sc-back cap">'+u.back+'</button>':'')+'</div>';
+  sch.querySelectorAll('.sc-opts button').forEach(b=>b.onclick=()=>{ans[step]=+b.dataset.i;step++;render()});
+  const bk=sch.querySelector('.sc-back');if(bk)bk.onclick=()=>{step--;render()};return}
+ let tot=0;const weak=[];PQ.forEach((q,i)=>{if(!i)return;const v=q.o[ans[i]][2];tot+=v;if(v<=1)weak.push([v,q.k])});
+ const score=Math.round(tot/15*100);weak.sort((a,b)=>a[0]-b[0]);const tips=weak.slice(0,3).map(w=>TIP[w[1]]);
+ const fit=u.fit[score>=75?0:score>=45?1:2];const serv=tips.length?tips[0].s[li]:(l==='en'?'Reels and video':'Reel e video');
+ const lines=PQ.map((q,i)=>'- '+q[l]+' '+q.o[ans[i]][li]).join('\n');
+ const body=(l==='en'?'Hi Emanuela,\nhere is my check-up ('+score+'/100):\n\n':'Ciao Emanuela,\necco il mio check-up ('+score+'/100):\n\n')+lines+(l==='en'?'\n\nMy profile: @\nI\'d like to talk about: '+serv:'\n\nIl mio profilo: @\nVorrei parlare di: '+serv);
+ const href='mailto:emanuelacamileri@gmail.com?subject='+encodeURIComponent(u.subj+' n°'+nPr)+'&body='+encodeURIComponent(body);
+ sch.innerHTML=head()+'<div class="timbro"><b>'+score+'</b><span>/100 '+u.punti+'</span></div><div class="esito fade"><h3>'+fit+'</h3><ol>'+(tips.length?tips.map(t=>'<li>'+t[l]+'</li>').join(''):'<li>'+u.ok+'</li>')+'</ol><p class="serv">'+u.serv+' <b>'+serv+'</b></p><div class="sc-row"><a class="sc-send" href="'+href+'">'+u.send+'</a><button type="button" class="sc-back cap" style="margin:0">'+u.redo+'</button></div></div>';
+ sch.querySelector('.sc-back').onclick=()=>{step=0;ans=[];render()}}
+render();
+const _setLang=setLang;setLang=function(l){_setLang(l);render()};
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+</script>
+</body>
+</html>
